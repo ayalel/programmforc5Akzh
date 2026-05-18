@@ -1,0 +1,104 @@
+--- Process 1292 created
+--- Process 1292 loaded C:\Windows\System32\ntdll.dll at 00007ffcc1660000
+--- Process 1292 loaded C:\Windows\System32\kernel32.dll at 00007ffcc0480000
+--- Process 1292 loaded C:\Windows\System32\KernelBase.dll at 00007ffcbe4a0000
+--- Process 1292 thread 11112 created
+--- Process 1292 loaded C:\msys64\usr\bin\msys-2.0.dll at 0000000180040000
+--- Process 1292 loaded C:\Windows\System32\advapi32.dll at 00007ffcc0690000
+--- Process 1292 loaded C:\Windows\System32\msvcrt.dll at 00007ffcbf4a0000
+--- Process 1292 loaded C:\Windows\System32\sechost.dll at 00007ffcc0750000
+--- Process 1292 loaded C:\Windows\System32\rpcrt4.dll at 00007ffcc1330000
+--- Process 1292 loaded C:\Windows\System32\cryptbase.dll at 00007ffcbd660000
+--- Process 1292 loaded C:\Windows\System32\bcryptprimitives.dll at 00007ffcbf300000
+ 8195    8195 [main] file_trace_msys (1292) sigprocmask: 0 = sigprocmask (0, 0x0, 0x180373370)
+--- Process 1292 thread 3000 created
+10569   18764 [main] file_trace_msys (1292) time: 1779068343 = time(0x0)
+  368   19132 [main] file_trace_msys (1292) sigprocmask: 0 = sigprocmask (0, 0x0, 0xA00000100)
+  885   20017 [main] file_trace_msys (1292) _cygwin_istext_for_stdio: fd 0: not open
+  158   20175 [main] file_trace_msys (1292) _cygwin_istext_for_stdio: fd 1: not open
+  143   20318 [main] file_trace_msys (1292) _cygwin_istext_for_stdio: fd 2: not open
+  719   21037 [main] file_trace_msys (1292) time: 1779068343 = time(0x0)
+24462   45499 [main] file_trace_msys 1687 client_request::make_request: cygserver un-available
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\netapi32.dll at 00007ffca23d0000
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\samcli.dll at 00007ffcbc740000
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\ucrtbase.dll at 00007ffcbe060000
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\samlib.dll at 00007ffcbc760000
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\netutils.dll at 00007ffcbc790000
+13790   59289 [main] file_trace_msys 1687 normalize_posix_path: src /dev/null
+  375   59664 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\ws2_32.dll at 00007ffcc1450000
+--- Process 1292 (pid: 1687) loaded C:\Windows\System32\mswsock.dll at 00007ffcbd340000
+ 5958   65622 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+  447   66069 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+  986   67055 [main] file_trace_msys 1687 open: open(output.txt, 0x601)
+   58   67113 [main] file_trace_msys 1687 normalize_posix_path: src output.txt
+  108   67221 [main] file_trace_msys 1687 cwdstuff::get: (/c/Users/nagia/Desktop/Часть 5) = cwdstuff::get (0xC20720, 32768, 1, 0), errno 0
+  744   67965 [main] file_trace_msys 1687 symlink_info::check: not a symlink
+   60   68025 [main] file_trace_msys 1687 symlink_info::check: 0 = symlink.check(C:\Users\nagia\Desktop\Часть 5\output.txt, 0x7FFFFB690) (mount_flags 0x6020, path_flags 0x0)
+  198   68223 [main] file_trace_msys 1687 fhandler_base::open: (\??\C:\Users\nagia\Desktop\Часть 5\output.txt, 0x601)
+  814   69037 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+  220   69257 [main] file_trace_msys 1687 fhandler_base::open: 1 = fhandler_base::open(\??\C:\Users\nagia\Desktop\Часть 5\output.txt, 0x601)
+  129   69386 [main] file_trace_msys 1687 fhandler_base::open_fs: 1 = fhandler_disk_file::open(\??\C:\Users\nagia\Desktop\Часть 5\output.txt, 0x601)
+  140   69526 [main] file_trace_msys 1687 open: 3 = open(output.txt, 0x601)
+  467   69993 [main] file_trace_msys 1687 time: 1779068343 = time(0x0)
+   66   70059 [main] file_trace_msys 1687 fstat: 0 = fstat(1, 0x7FFFFC560)
+  241   70300 [main] file_trace_msys 1687 write: write(3, 0x100403010, 52)
+  227   70527 [main] file_trace_msys 1687 write: 52 = write(3, 0x100403010, 52)
+   64   70591 [main] file_trace_msys 1687 time: 1779068343 = time(0x0)
+  175   70766 [main] file_trace_msys 1687 open: open(/usr/share/zoneinfo/Europe/Moscow, 0x50000)
+   91   70857 [main] file_trace_msys 1687 normalize_posix_path: src /usr/share/zoneinfo/Europe/Moscow
+  776   71633 [main] file_trace_msys 1687 symlink_info::check: not a symlink
+   60   71693 [main] file_trace_msys 1687 symlink_info::check: 0 = symlink.check(C:\msys64\usr\share\zoneinfo\Europe\Moscow, 0x7FFFFB3D0) (mount_flags 0x32008, path_flags 0x0)
+  195   71888 [main] file_trace_msys 1687 fhandler_base::open: (\??\C:\msys64\usr\share\zoneinfo\Europe\Moscow, 0x50000)
+  231   72119 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+  146   72265 [main] file_trace_msys 1687 fhandler_base::open: 1 = fhandler_base::open(\??\C:\msys64\usr\share\zoneinfo\Europe\Moscow, 0x50000)
+   92   72357 [main] file_trace_msys 1687 fhandler_base::open_fs: 1 = fhandler_disk_file::open(\??\C:\msys64\usr\share\zoneinfo\Europe\Moscow, 0x50000)
+   92   72449 [main] file_trace_msys 1687 open: 4 = open(/usr/share/zoneinfo/Europe/Moscow, 0x50000)
+   60   72509 [main] file_trace_msys 1687 read: read(4, 0xA00018270, 59064) blocking
+  150   72659 [main] file_trace_msys 1687 read: 908 = read(4, 0xA00018270, 908)
+   58   72717 [main] file_trace_msys 1687 close: close(4)
+   63   72780 [main] file_trace_msys 1687 fhandler_base::close: closing '/usr/share/zoneinfo/Europe/Moscow' handle 0x1F0
+   68   72848 [main] file_trace_msys 1687 close: 0 = close(4)
+  125   72973 [main] file_trace_msys 1687 open: open(/usr/share/zoneinfo/posixrules, 0x50000)
+   73   73046 [main] file_trace_msys 1687 normalize_posix_path: src /usr/share/zoneinfo/posixrules
+  849   73895 [main] file_trace_msys 1687 symlink_info::check: not a symlink
+   95   73990 [main] file_trace_msys 1687 symlink_info::check: 0 = symlink.check(C:\msys64\usr\share\zoneinfo\posixrules, 0x7FFFFB150) (mount_flags 0x32008, path_flags 0x0)
+  265   74255 [main] file_trace_msys 1687 fhandler_base::open: (\??\C:\msys64\usr\share\zoneinfo\posixrules, 0x50000)
+  308   74563 [main] file_trace_msys 1687 fhandler_base::set_flags: filemode set to binary
+  200   74763 [main] file_trace_msys 1687 fhandler_base::open: 1 = fhandler_base::open(\??\C:\msys64\usr\share\zoneinfo\posixrules, 0x50000)
+  120   74883 [main] file_trace_msys 1687 fhandler_base::open_fs: 1 = fhandler_disk_file::open(\??\C:\msys64\usr\share\zoneinfo\posixrules, 0x50000)
+  128   75011 [main] file_trace_msys 1687 open: 4 = open(/usr/share/zoneinfo/posixrules, 0x50000)
+   89   75100 [main] file_trace_msys 1687 read: read(4, 0xA0002CCC0, 59064) blocking
+  201   75301 [main] file_trace_msys 1687 read: 1744 = read(4, 0xA0002CCC0, 1744)
+   87   75388 [main] file_trace_msys 1687 close: close(4)
+   87   75475 [main] file_trace_msys 1687 fhandler_base::close: closing '/usr/share/zoneinfo/posixrules' handle 0x1F4
+  105   75580 [main] file_trace_msys 1687 close: 0 = close(4)
+  272   75852 [main] file_trace_msys 1687 getpid: 1687 = getpid()
+   90   75942 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 74)
+  129   76071 [main] file_trace_msys 1687 write: 74 = write(3, 0x7FFFFCAD0, 74)
+   91   76162 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 40)
+  102   76264 [main] file_trace_msys 1687 write: 40 = write(3, 0x7FFFFCAD0, 40)
+   90   76354 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 40)
+   95   76449 [main] file_trace_msys 1687 write: 40 = write(3, 0x7FFFFCAD0, 40)
+   89   76538 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 40)
+   95   76633 [main] file_trace_msys 1687 write: 40 = write(3, 0x7FFFFCAD0, 40)
+   87   76720 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 40)
+   97   76817 [main] file_trace_msys 1687 write: 40 = write(3, 0x7FFFFCAD0, 40)
+   86   76903 [main] file_trace_msys 1687 write: write(3, 0x7FFFFCAD0, 40)
+  102   77005 [main] file_trace_msys 1687 write: 40 = write(3, 0x7FFFFCAD0, 40)
+   89   77094 [main] file_trace_msys 1687 close: close(3)
+   87   77181 [main] file_trace_msys 1687 fhandler_base::close: closing '/c/Users/nagia/Desktop/Часть 5/output.txt' handle 0x1E0
+  179   77360 [main] file_trace_msys 1687 close: 0 = close(3)
+ 1936   79296 [main] file_trace_msys 1687 write: 160 = write(1, 0xA00001EC0, 160)
+  171   79467 [main] file_trace_msys 1687 do_exit: do_exit (0), exit_state 1
+  213   79680 [main] file_trace_msys 1687 void: 0x0 = signal (20, 0x1)
+  186   79866 [main] file_trace_msys 1687 void: 0x0 = signal (1, 0x1)
+  168   80034 [main] file_trace_msys 1687 void: 0x0 = signal (2, 0x1)
+  109   80143 [main] file_trace_msys 1687 void: 0x0 = signal (3, 0x1)
+  111   80254 [main] file_trace_msys 1687 fhandler_base::close: closing '/dev/null' handle 0x318
+   92   80346 [main] file_trace_msys 1687 fhandler_base::close: closing '' handle 0xA50
+  162   80508 [main] file_trace_msys 1687 fhandler_base::close: closing '' handle 0xA28
+  177   80685 [main] file_trace_msys 1687 getpid: 1687 = getpid()
+--- Process 1292 (pid: 1687) thread 12544 exited with status 0x0
+--- Process 1292 (pid: 1687) thread 11112 exited with status 0x0
+--- Process 1292 (pid: 1687) exited with status 0x0
